@@ -3,9 +3,8 @@
 import os
 
 ENTRY = (
-    "I'm human: I failed the traffic-light CAPTCHA three times, "
-    "apologized to my laptop out loud, and my cat watched like a "
-    "disappointed driving instructor."
+    "I'm human: my junk drawer holds three dead batteries, one mystery "
+    "key, and a charger for a phone I buried in 2019."
 )
 
 
